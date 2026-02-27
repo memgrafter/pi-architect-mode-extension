@@ -1,0 +1,14 @@
+{
+  "name": "pi-architect-mode-extension",
+  "version": "0.1.0",
+  "description": "architect mode extension for pi",
+  "type": "module",
+  "keywords": ["pi-package", "architect", "planning"],
+  "files": ["extensions", "README.md"],
+  "pi": {
+    "extensions": ["./extensions"]
+  },
+  "peerDependencies": {
+    "@mariozechner/pi-coding-agent": "*"
+  }
+}
